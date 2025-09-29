@@ -33,7 +33,7 @@ function Navbar() {
         <Link to="/HealthRecommendation" className="health">HealthRecommendation</Link>
 
         <div className="nav-middle">
-          {isAuthenticated && <Link to="/">Dashboard</Link>}
+          {isAuthenticated && <Link to="/">Restart</Link>}
         </div>
 
         <div className="nav-right">

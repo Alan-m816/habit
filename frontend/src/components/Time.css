@@ -1,0 +1,19 @@
+
+.bg-container {
+  color: #f1f1f1;
+  text-align: right;
+}
+
+.tittle {
+  display: none;
+}
+
+.time-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.date-text {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}

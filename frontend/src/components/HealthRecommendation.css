@@ -1,0 +1,93 @@
+.recommendation-card {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px 20px;
+  background: #f0fdf4;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.recommendation-card h2 {
+  color: #1b4332;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.input-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2d6a4f;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #b7d3c2;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 12px 25px;
+  background: #40916c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #2d6a4f;
+}
+
+.result {
+  margin-top: 25px;
+  text-align: left;
+  background: #e6f4ea;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #40916c;
+  line-height: 1.6;
+}
+
+.result p {
+  margin: 10px 0;
+}
+
+.result h3 {
+  color: #1b4332;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.motivation {
+  color: #2d6a4f;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.hydration {
+  color: #1b4332;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.closing {
+  text-align: center;
+  font-weight: 600;
+  color: #40916c;
+  margin-top: 15px;
+}

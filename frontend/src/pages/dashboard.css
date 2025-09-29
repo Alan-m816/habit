@@ -1,0 +1,132 @@
+/* dashboard.css */
+
+.dashboard-layout {
+  display: flex;
+  height: calc(100vh - 70px); 
+  width: 100%;
+  background: #f7f8fc;
+  overflow: hidden;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 2rem 3rem;
+  overflow-y: auto;
+}
+
+.dashboard-info {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.progress {
+  margin: 1.5rem 0;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 5px;
+  margin-top: 0.3rem;
+}
+
+.progress-fill {
+  height: 10px;
+  background: linear-gradient(90deg, #6366f1, #7c3aed);
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.dashboard-btn {
+  background: #6366f1;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+}
+
+.dashboard-btn:hover {
+  background: #4f46e5;
+}
+
+.habit-form {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.habit-form input {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.habit-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.habit-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: transform 0.2s ease;
+}
+
+.habit-card:hover {
+  transform: translateY(-3px);
+}
+
+.habit-card.completed {
+  border-left: 5px solid #22c55e;
+}
+
+.habit-date {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 0.8rem;
+}
+
+.mark-btn {
+  display: inline-block;
+  background: #3b82f6;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+.mark-btn.done {
+  background: #22c55e;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    padding: 1.5rem;
+  }
+}

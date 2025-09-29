@@ -1,0 +1,158 @@
+/* ------------------ Body & Global ------------------ */
+body {
+    margin: 0;
+    font-family: 'Inter', 'Helvetica', 'Arial', sans-serif;
+    background: #f3f4f6; /* subtle light gray background */
+    color: #111827;
+    line-height: 1.6;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  button {
+    cursor: pointer;
+    font-family: inherit;
+  }
+  
+  /* ------------------ Form Container ------------------ */
+  .form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  }
+  
+  /* ------------------ Form Card ------------------ */
+  .form-card {
+    background: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .form-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* ------------------ Form Title ------------------ */
+  .form-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #111827;
+    text-align: center;
+  }
+  
+  /* ------------------ Form Inputs ------------------ */
+  .form-input {
+    padding: 0.85rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 1rem;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .form-input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+  }
+  
+  /* ------------------ Buttons ------------------ */
+  .form-button {
+    padding: 0.85rem 1rem;
+    background-color: #4f46e5;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .form-button:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+  }
+  
+  /* ------------------ Links ------------------ */
+  .form-link {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .form-link a {
+    color: #4f46e5;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+  }
+  
+  .form-link a:hover {
+    color: #4338ca;
+    text-decoration: underline;
+  }
+  
+  /* ------------------ Responsive Text & Layout ------------------ */
+  @media (max-width: 480px) {
+    .form-card {
+      padding: 2rem 1.5rem;
+      border-radius: 10px;
+    }
+  
+    .form-title {
+      font-size: 1.5rem;
+    }
+  
+    .form-input {
+      font-size: 0.95rem;
+    }
+  
+    .form-button {
+      font-size: 0.95rem;
+    }
+  }
+  
+  /* ------------------ Alerts / Messages (optional) ------------------ */
+  .alert {
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+  }
+  
+  .alert-success {
+    background-color: #d1fae5;
+    color: #065f46;
+  }
+  
+  .alert-error {
+    background-color: #fee2e2;
+    color: #b91c1c;
+  }
+  .form-text {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  
+  .form-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .form-link:hover {
+    text-decoration: underline;
+  }
+  
